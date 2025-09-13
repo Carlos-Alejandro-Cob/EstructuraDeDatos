@@ -1,0 +1,16 @@
+c:\EstructuraDeDatos\bin\Release\net8.0-windows\EstructuraDeDatos.exe
+c:\EstructuraDeDatos\bin\Release\net8.0-windows\EstructuraDeDatos.deps.json
+c:\EstructuraDeDatos\bin\Release\net8.0-windows\EstructuraDeDatos.runtimeconfig.json
+c:\EstructuraDeDatos\bin\Release\net8.0-windows\EstructuraDeDatos.dll
+c:\EstructuraDeDatos\bin\Release\net8.0-windows\EstructuraDeDatos.pdb
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.Properties.Resources.resources
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.csproj.GenerateResource.cache
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.GeneratedMSBuildEditorConfig.editorconfig
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.AssemblyInfoInputs.cache
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.AssemblyInfo.cs
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.csproj.CoreCompileInputs.cache
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.dll
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\refint\EstructuraDeDatos.dll
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.pdb
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\EstructuraDeDatos.genruntimeconfig.cache
+c:\EstructuraDeDatos\obj\Release\net8.0-windows\ref\EstructuraDeDatos.dll
